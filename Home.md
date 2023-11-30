@@ -10,7 +10,7 @@ Welcome to the Joodle Dump wiki!
 - [Macros](https://github.com/albertonl/joodle_dump/wiki/Macros)
 - [Function reference](https://github.com/albertonl/joodle_dump/wiki/Function_reference)
 
-# Functionality
+# How it works
 
 - [Sprite movement](https://github.com/albertonl/joodle_dump/wiki/Sprite_movement)
 - [World generation](https://github.com/albertonl/joodle_dump/wiki/World_generation)
