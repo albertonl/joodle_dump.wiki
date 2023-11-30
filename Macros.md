@@ -1,4 +1,4 @@
-In the source code of Doodle Jump, we have defined a set of macros to avoid unnecessary repetition of hardcoded values in the code and possible conflicts with non-updated sections of the code. The value of these macros may be modified at the user's discretion, bearing in mind that it might alter the program's overall functionality.
+In the source code of Joodle Dump, we have defined a set of macros to avoid unnecessary repetition of hardcoded values in the code and possible conflicts with non-updated sections of the code. The value of these macros may be modified at the user's discretion, bearing in mind that it might alter the program's overall functionality.
 
 ### `WIDTH`
 
