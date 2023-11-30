@@ -1,4 +1,4 @@
-Welcome to the Doodle Jump wiki!
+Welcome to the Joodle Dump wiki!
 
 - [How to play](https://github.com/albertonl/joodle_dump/wiki/How_to_play)
 - [Installation](https://github.com/albertonl/joodle_dump/wiki/Installation)
