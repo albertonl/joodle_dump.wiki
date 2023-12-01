@@ -23,3 +23,21 @@ The maximum number of blocks that can be displayed on the screen at the same tim
 _Default value: 150_
 
 The maximum height of a single jump (in pixels). This value corresponds to the amplitude of the sinusoidal function that is in charge of calculating the movement across the Y-axis.
+
+## Function-like macros
+
+### `height(x)`
+
+Used for getting the height of the sprite as a simpler alternative to using `player->h` every time.
+
+```c
+#define height(x) x->h
+```
+
+### `width(x)`
+
+Used for getting the width of the sprite as a simpler alternative to using `player->w` every time.
+
+```c
+#define width(x) x->w
+```
